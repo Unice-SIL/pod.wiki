@@ -65,8 +65,18 @@ window.onload = function( ) {
 
 (ou pas) selon votre contexte (chargement dans `<head></head>`, avant `</body>`, utilisation d'un CMS, etc.).
 
-##Changer le fond
+##Modifier l'aspect
 Il est possible d'agir sur le fond de l'`<iframe>` en décommentant et éditant le paramètre `bodyBackground:`.
+
+De même, les informations de style contenues dans l'attribut `style` de l'`<iframe>` peuvent être fournies séparément :
+```CSS
+#pod_frame {
+    width: 100%;
+    border: 0 none;
+    …
+}
+```
+et éditées si nécessaire.
 
 ##Exemples
 Voici quelques exemples de mise en œuvre, d'après les contenus d'UNS.Pod :
