@@ -38,7 +38,7 @@ Le principe consiste à appeler dans un iframe (attribut « src »)
         style="width: 100%; border: 0 none;"></iframe>
 ```
 
-une URL existante de Pod, parmi celles listant les vidéos par chaînes / thèmes / utilisateurs / types / disciplines / mots-clés (accessibles depuis le menu et la colonne de droite de la page d'accueil de Pod), puis à lui ajouter le paramètre « is_iframe » en donnant une valeur (n'importe laquelle) à ce dernier.
+une URL existante de Pod, parmi celles listant les vidéos par chaînes / thèmes / utilisateurs / types / disciplines ou mots-clés (accessibles depuis le menu et la colonne de droite de la page d'accueil de Pod), puis à lui ajouter le paramètre « is_iframe » en donnant une valeur (n'importe laquelle) à ce dernier.
 
 L'appel de fichier Javascript
 ```HTML
@@ -46,7 +46,7 @@ L'appel de fichier Javascript
         src="http://pod.univ.fr/static/js/iframe-resizer/iframeResizer.min.js"></script>
 ```
 
-charge de quoi permettre de le redimensionner (en hauteur) selon son contenu (entre autres possibilités, voir [iFrame Resizer](http://davidjbradshaw.github.io/iframe-resizer/)), à l'aide des quelques lignes de javascript
+charge un outil permettant de le redimensionner (en hauteur) selon son contenu (entre autres possibilités, voir [iFrame Resizer](http://davidjbradshaw.github.io/iframe-resizer/)), à l'aide des quelques lignes de javascript
 ```javascript
 iFrameResize( {
         checkOrigin: 'pod.univ.fr',
@@ -65,12 +65,19 @@ window.onload = function( ) {
 
 (ou pas) selon votre contexte (chargement dans `<head></head>`, avant `</body>`, utilisation d'un CMS, etc.).
 
+**Important**
+Le paramètre `checkOrigin:` peut contenir :
+* le nom de domaine de votre instance de Pod (si votre page est sur un domaine différent),
+* `true` (par défaut, soit le ndd figurant dans l'attribut `src`de l'`<iframe>`),
+* `false` (pas de contrôle de provenance du contenu de l'`<iframe>`).
+
 ##Modifier l'aspect
 Il est possible d'agir sur le fond de l'`<iframe>` en décommentant et éditant le paramètre `bodyBackground:`.
 
 De même, les informations de style contenues dans l'attribut `style` de l'`<iframe>` peuvent être fournies séparément :
 ```CSS
 #pod_frame {
+
     width: 100%;
     border: 0 none;
     …
