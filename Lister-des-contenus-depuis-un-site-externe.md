@@ -87,9 +87,9 @@ et éditées si nécessaire.
 
 ##Exemples
 Voici quelques exemples de mise en œuvre, d'après les contenus d'UNS.Pod, listant des contenus correspondant à :
-* [un type](http://unspod.unice.fr/static/iframed_lists_samples/type.html),
+* [une chaîne](http://unspod.unice.fr/static/iframed_lists_samples/channel.html),
 * [une discipline](http://unspod.unice.fr/static/iframed_lists_samples/discipline.html),
-* [une chaîne](http://unspod.unice.fr/static/iframed_lists_samples/channel.html).
+* [un type](http://unspod.unice.fr/static/iframed_lists_samples/type.html).
 
 ##Source
-Vous pouvez télécharger [une archive zip contenant un fichier HTML reprenant l'exemple ci-dessus](http://unspod.unice.fr/static/iframed_lists_samples/iframed_list-sample.html.zip).
+Vous pouvez télécharger [une archive zip contenant un fichier HTML](http://unspod.unice.fr/static/iframed_lists_samples/iframed_list-sample.html.zip) reprenant l'exemple ci-dessus.
