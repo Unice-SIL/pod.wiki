@@ -1,4 +1,3 @@
-#Lister des contenus depuis un site externe
 Il est possible d'afficher une liste de contenus publiés sur une instance de Pod (par chaîne / theme / utilisateur / type / discipline ou mot-clé) depuis une page servie depuis un autre site en utilisant :
 * la balise HTML `<iframe>`,
 * une librairie JS ([iFrame Resizer](http://davidjbradshaw.github.io/iframe-resizer/)) facilitant les manipulations sur cette balise,
