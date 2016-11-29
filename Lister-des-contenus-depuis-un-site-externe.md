@@ -20,7 +20,7 @@ Voici un exemple de marquage listant les contenus de l'utilisateur « username�
     window.onload = function( ) {
 
         iFrameResize( {
-                checkOrigin: 'pod.univ.fr',
+                //checkOrigin: 'pod.univ.fr',
                 //bodyBackground: "#fff none no-repeat fixed center",
             },
             '#pod_frame'
@@ -49,7 +49,7 @@ L'appel de fichier Javascript
 charge un outil permettant de le redimensionner (en hauteur) selon son contenu (entre autres possibilités, voir [iFrame Resizer](http://davidjbradshaw.github.io/iframe-resizer/)), à l'aide des quelques lignes de javascript
 ```javascript
 iFrameResize( {
-        checkOrigin: 'pod.univ.fr',
+        //checkOrigin: 'pod.univ.fr',
         //bodyBackground: "#fff none no-repeat fixed center",
     },
     '#pod_frame'
@@ -63,12 +63,12 @@ window.onload = function( ) {
 };
 ```
 
-(ou pas) selon votre contexte (chargement dans `<head></head>`, avant `</body>`, utilisation d'un CMS, etc.).
+(ou pas) selon votre contexte (chargement du code Javascript dans `<head></head>`, avant `</body>`, utilisation d'un CMS, etc.).
 
 **Important**
 Le paramètre `checkOrigin:` peut contenir :
 * le nom de domaine de votre instance de Pod (si votre page est sur un domaine différent),
-* `true` (par défaut, soit le ndd figurant dans l'attribut `src`de l'`<iframe>`),
+* `true` (par défaut, soit le domaine figurant dans l'attribut `src`de l'`<iframe>`),
 * `false` (pas de contrôle de provenance du contenu de l'`<iframe>`).
 
 ##Modifier l'aspect
@@ -86,10 +86,10 @@ De même, les informations de style contenues dans l'attribut `style` de l'`<ifr
 et éditées si nécessaire.
 
 ##Exemples
-Voici quelques exemples de mise en œuvre, d'après les contenus d'UNS.Pod :
-* [pour un type](http://unspod.unice.fr/static/iframed_lists_samples/type.html),
-* [pour une discipline](http://unspod.unice.fr/static/iframed_lists_samples/channel.html),
-* [pour une chaîne](http://unspod.unice.fr/static/iframed_lists_samples/channel.html).
+Voici quelques exemples de mise en œuvre, d'après les contenus d'UNS.Pod, listant des contenus correspondant à :
+* [un type](http://unspod.unice.fr/static/iframed_lists_samples/type.html),
+* [une discipline](http://unspod.unice.fr/static/iframed_lists_samples/discipline.html),
+* [une chaîne](http://unspod.unice.fr/static/iframed_lists_samples/channel.html).
 
 ##Source
 Vous pouvez télécharger [une archive zip contenant un fichier HTML reprenant l'exemple ci-dessus](http://unspod.unice.fr/static/iframed_lists_samples/iframed_list-sample.html.zip).
