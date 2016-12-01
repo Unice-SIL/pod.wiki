@@ -103,7 +103,7 @@ Voici quelques exemples de mise en œuvre, d'après les contenus d'UNS.Pod, list
 ##Source
 Vous pouvez télécharger [une archive zip contenant un fichier HTML](http://unspod.unice.fr/static/iframed_lists_samples/iframed_list-sample.html.zip) reprenant l'exemple ci-dessus.
 
-##Version simple (HTML seul) <a id="versionSimple"></a>
+##Version simple (HTML seul) <a name="versionSimple"></a>
 Si, peu importe la raison (CMS utilisant un éditeur filtrant le marquage notamment), l'utilisation de JavaScript n'est pas envisageable dans votre contexte, vous pouvez toujours utiliser le marquage de l'`<iframe>` seul.
 
 ```HTML
