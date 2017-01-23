@@ -2,10 +2,12 @@
 * [**Comment créer mon compte ?**](#monCompte)
 * [**Pourquoi mon contenu n'apparaît pas sur la page d'accueil ?**](#pasSurPageAccueil)
 
+>Vous pouvez aussi visiter la page « [Foire aux questions](https://github.com/EsupPortail/pod/wiki/Foire-Aux-Questions) » du projet ESUP-Portail.
+
 ##Quel est le mot de passe demandé pour accéder au contenu ? <a name="motDePasse"></a>
 Les contenus montrant un cadenas dans la barre supérieure de leur vignette sont « protégés par mot de passe », ce qui signifie que la personne ayant déposé ces contenus a spécifié un mot de passe indispensable pour y accéder.
 
-Cela n'a rien à voir avec les identifiants permettant de s'authentifier sur la plate-forme, via le bouton « Connexion ».
+Cela n'a rien à voir avec les identifiants permettant de s'authentifier sur la plate-forme via le bouton « Connexion ».
 
 En principe, ce mot de passe vous aura été communiqué par la personne ayant déposé le contenu.
 
@@ -26,4 +28,3 @@ La page d'accueil d'UNSpod liste les derniers contenus publics, c'est à dire do
 * n'est pas restreint aux seuls membres de l'Université (disposant donc d'un identifiant UNS),
 
 et qui ne sont pas en mode « brouillon » (contenu visible et accessible uniquement par la personne l'ayant déposé).
-
