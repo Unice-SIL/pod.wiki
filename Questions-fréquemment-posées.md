@@ -1,11 +1,11 @@
-* [**Quel est le mot de passe demandé pour accéder au contenu ?**](#motDePasse)
+* [**Quel est ce mot de passe demandé lorsque je tente d'accéder à un contenu ?**](#motDePasse)
 * [**Comment créer mon compte ?**](#monCompte)
 * [**Pourquoi mon contenu n'apparaît pas sur la page d'accueil ?**](#pasSurPageAccueil)
 
 >Vous pouvez aussi visiter la page « [Foire aux questions](https://github.com/EsupPortail/pod/wiki/Foire-Aux-Questions) » du projet ESUP-Portail.
 
  <a name="motDePasse"></a> 
-##Quel est le mot de passe demandé pour accéder au contenu ?
+##Quel est ce mot de passe demandé lorsque je tente d'accéder à un contenu ?
 Tout contenu montrant un cadenas dans la barre supérieure de sa vignette est « protégé par mot de passe », ce qui signifie que la personne l'ayant déposé a spécifié un mot de passe indispensable pour y accéder.
 
 Cela n'a rien à voir avec les identifiants permettant de s'authentifier sur la plate-forme via le bouton « Connexion ».
