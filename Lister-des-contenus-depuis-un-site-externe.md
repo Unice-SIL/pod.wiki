@@ -6,14 +6,14 @@ Il est possible d'afficher une liste de contenus publiés sur une instance de Po
 
 L'utilisation de JavaScript n'est pas obligatoire (voir [dernier paragraphe](#versionBasique)).
 
-##Exemples
+## Exemples
 Voici quelques exemples de mise en œuvre, d'après les contenus d'UNS.Pod, listant des contenus correspondant à :
 
 * [une chaîne](http://unspod.unice.fr/doc/iframed_lists_samples/channel.html),
 * [une discipline](http://unspod.unice.fr/doc/iframed_lists_samples/discipline.html),
 * [un type](http://unspod.unice.fr/doc/iframed_lists_samples/type.html).
 
-##Marquage type
+## Marquage type
 Ci-après un exemple de marquage listant les contenus de l'utilisateur « username » depuis l'instance de Pod « pod.univ.fr » :
 
 ```HTML
@@ -41,7 +41,7 @@ Ci-après un exemple de marquage listant les contenus de l'utilisateur « usern
 </script>
 ```
 
-##Principe
+## Principe
 Le principe consiste à appeler dans un iframe (attribut « src »)
 
 ```HTML
@@ -81,7 +81,7 @@ window.onload = function( ) {
 
 (ou pas) selon votre contexte (chargement du code Javascript dans `<head></head>`, juste avant `</body>`, utilisation d'un CMS, etc.).
 
->**Note :** le paramètre `checkOrigin` peut contenir :
+> **Note :** le paramètre `checkOrigin` peut contenir :
 
 >* le nom de domaine du contenu de l'`<iframe>`, utile si ce contenu contient des liens vers un domaine différent de la valeur par défaut (voir ci-dessous) - mais cela ne se produira pas dans notre contexte d'utilisation ;
 >* `true` (valeur par défaut, reprenant le domaine figurant dans l'attribut `src`de l'`<iframe>`) ;
@@ -89,7 +89,7 @@ window.onload = function( ) {
 
 >Vous ne devriez pas, en principe, avoir besoin de modifier ce réglage. Si vous rencontrez des problèmes de redimensionnement, positionnez-le à `false` pour voir si cela débloque la situation.
 
-##Modifier l'aspect
+## Modifier l'aspect
 Il est possible d'agir sur le fond de l'`<iframe>` en décommentant et éditant le paramètre `bodyBackground`. De même, les marges du `<body>` du contenu de l'`<iframe>`peuvent être ajustées (ainsi que d'autres paramètres, voir [iFrame Resizer](http://davidjbradshaw.github.io/iframe-resizer/)).
 
 Enfin, les informations de style contenues dans l'attribut `style` de l'`<iframe>` peuvent être fournies séparément :
@@ -105,7 +105,7 @@ Enfin, les informations de style contenues dans l'attribut `style` de l'`<iframe
 
 et éditées si nécessaire.
 
-##Version basique (HTML seul) <a name="versionBasique"></a>
+## Version basique (HTML seul) <a name="versionBasique"></a>
 Si, peu importe la raison (CMS filtrant le marquage transmis par son éditeur en ligne notamment), l'utilisation de JavaScript n'est pas envisageable dans votre contexte, vous pouvez toujours utiliser le marquage de l'`<iframe>` seul.
 
 ```HTML
@@ -115,7 +115,7 @@ Si, peu importe la raison (CMS filtrant le marquage transmis par son éditeur en
 
 Dans ce cas il faudra lui déclarer spécifiquement une hauteur, qui sera fixe (si cette valeur est insuffisante, l'`<iframe>` sera partiellement affiché et doté d'un ascenseur vertical).
 
->**Note :** cette hauteur devra être exprimée en pixels si vos pages déclarent utiliser HTML5, les valeurs de hauteur d'`<iframe>` en pourcentage n'étant prises en compte qu'en HTML4.
+> **Note :** cette hauteur devra être exprimée en pixels si vos pages déclarent utiliser HTML5, les valeurs de hauteur d'`<iframe>` en pourcentage n'étant prises en compte qu'en HTML4.
 
-##Source
+## Source
 Vous pouvez télécharger [une archive zip contenant un fichier HTML](http://unspod.unice.fr/doc/iframed_lists_samples/iframed_list-sample.html.zip) ayant servi de point de départ aux exemples ci-dessus.
