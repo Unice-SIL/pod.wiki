@@ -6,7 +6,7 @@
 
  <a name="motDePasse"></a> 
 ## Quel est ce mot de passe demandé lorsque je tente d'accéder à un contenu ?
-Tout contenu montrant un cadenas dans la barre supérieure de sa vignette est « protégé par mot de passe », ce qui signifie que la personne l'ayant déposé a spécifié un mot de passe indispensable pour y accéder.
+Tout contenu montrant un cadenas dans la barre supérieure de sa vignette est « protégé par mot de passe », ce qui signifie que la personne l'ayant déposé a spécifié un mot de passe indispensable pour y accéder, afin d'en restreindre l'audience.
 
 Cela n'a rien à voir avec les identifiants permettant de s'authentifier sur la plate-forme via le bouton « Connexion ».
 
