@@ -12,7 +12,7 @@ Cela n'a rien à voir avec les identifiants permettant de s'authentifier sur la 
 
 En principe, ce mot de passe vous aura été préalablement communiqué par la personne ayant déposé le contenu si vous faites partie du public auquel ce dernier est destiné.
 
-Si ce n'est pas le cas, vous pouvez contacter la personne ayant déposé le contenu par courriel en cliquant sur le lien « contacter son propriétaire », en bas de l'écran vous demandant le mot de passe.
+Si ce n'est pas le cas vous pouvez contacter la personne ayant déposé le contenu en cliquant sur le bouton « Contacter le propriétaire », en bas du formulaire vous demandant le mot de passe, afin de lui demander ce dernier.
 
 <a name="monCompte"></a>
 ## Comment créer mon compte ?
