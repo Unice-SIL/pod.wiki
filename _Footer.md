@@ -1,1 +1,1 @@
-[![UNS logo](http://unspod.unice.fr/static/images/logo-UNS_pod-bleu.svg)](http://unspod.unice.fr/)
+[![UNS logo](http://unspod.unice.fr/static/images/logo-prod-blue.svg)](http://unspod.unice.fr/)
