@@ -9,20 +9,20 @@ L'utilisation de JavaScript n'est pas obligatoire (voir [dernier paragraphe](#ve
 ## Exemples
 Voici quelques exemples de mise en œuvre, d'après les contenus d'UNS.Pod, listant des contenus correspondant à :
 
-* [une chaîne](http://unspod.unice.fr/doc/iframed_lists_samples/channel.html),
-* [une discipline](http://unspod.unice.fr/doc/iframed_lists_samples/discipline.html),
-* [un type](http://unspod.unice.fr/doc/iframed_lists_samples/type.html).
+* [une chaîne](https://unspod.unice.fr/doc/iframed_lists_samples/channel.html),
+* [une discipline](https://unspod.unice.fr/doc/iframed_lists_samples/discipline.html),
+* [un type](https://unspod.unice.fr/doc/iframed_lists_samples/type.html).
 
 ## Marquage type
-Ci-après un exemple de marquage listant les contenus de l'utilisateur « username » depuis l'instance de Pod « pod.univ.fr » :
+Ci-après un exemple de marquage listant les contenus de l'utilisateur « username » depuis l'instance de Pod « unspod.unice.fr » :
 
 ```HTML
 <script type="text/javascript"
-        src="http://pod.univ.fr/static/js/iframe-resizer/iframeResizer.min.js"></script>
+        src="https://unspod.unice.fr/static/js/iframe-resizer/iframeResizer.min.js"></script>
 
 
 <iframe id="pod_frame"
-        src="http://pod.univ.fr/videos/?owner=username&is_iframe=1"
+        src="https://unspod.unice.fr/videos/?owner=username&is_iframe=1"
         style="width: 100%; border: 0 none;"></iframe>
 
 
@@ -31,7 +31,7 @@ Ci-après un exemple de marquage listant les contenus de l'utilisateur « usern
     window.onload = function( ) {
 
         iFrameResize( {
-                //checkOrigin: 'pod.univ.fr',
+                //checkOrigin: 'unspod.unice.fr',
                 //bodyBackground: "#fff none no-repeat fixed center",
             },
             '#pod_frame'
@@ -46,7 +46,7 @@ Le principe consiste à appeler dans un iframe (attribut « src »)
 
 ```HTML
 <iframe id="pod_frame"
-        src="http://pod.univ.fr/videos/?owner=username&is_iframe=1"
+        src="https://unspod.unice.fr/videos/?owner=username&is_iframe=1"
         style="width: 100%; border: 0 none;"></iframe>
 ```
 
@@ -56,14 +56,14 @@ L'appel de fichier Javascript
 
 ```HTML
 <script type="text/javascript"
-        src="http://pod.univ.fr/static/js/iframe-resizer/iframeResizer.min.js"></script>
+        src="https://unspod.unice.fr/static/js/iframe-resizer/iframeResizer.min.js"></script>
 ```
 
 charge un outil permettant de le redimensionner (en hauteur) selon son contenu (entre autres possibilités, voir [iFrame Resizer](http://davidjbradshaw.github.io/iframe-resizer/)), à l'aide des quelques lignes de javascript
 
 ```javascript
 iFrameResize( {
-        //checkOrigin: 'pod.univ.fr',
+        //checkOrigin: 'unspod.unice.fr',
         //bodyBackground: "#fff none no-repeat fixed center",
         bodyMargin: '16px 6px 0',
     },
@@ -109,7 +109,7 @@ et éditées si nécessaire.
 Si, peu importe la raison (CMS filtrant le marquage transmis par son éditeur en ligne notamment), l'utilisation de JavaScript n'est pas envisageable dans votre contexte, vous pouvez toujours utiliser le marquage de l'`<iframe>` seul.
 
 ```HTML
-<iframe src="http://pod.univ.fr/videos/?owner=username&is_iframe=1"
+<iframe src="https://unspod.unice.fr/videos/?owner=username&is_iframe=1"
         style="height: 1025px; width: 100%; border: 0 none;"></iframe>
 ```
 
@@ -118,4 +118,4 @@ Dans ce cas il faudra lui déclarer spécifiquement une hauteur, qui sera fixe (
 > **Note :** cette hauteur devra être exprimée en pixels si vos pages déclarent utiliser HTML5, les valeurs de hauteur d'`<iframe>` en pourcentage n'étant prises en compte qu'en HTML4.
 
 ## Source
-Vous pouvez télécharger [une archive zip contenant un fichier HTML](http://unspod.unice.fr/doc/iframed_lists_samples/iframed_list-sample.html.zip) ayant servi de point de départ aux exemples ci-dessus.
+Vous pouvez télécharger [une archive zip contenant un fichier HTML](https://unspod.unice.fr/doc/iframed_lists_samples/iframed_list-sample.html.zip) ayant servi de point de départ aux exemples ci-dessus.
